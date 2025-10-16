@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morten Jensen – CV</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <nav>
+    <div class="inner container">
+      <div class="brand"><a class="button secondary" id="sendEmailCta" href="#" data-user="jensenmortenn" data-domain="gmail.com" data-subject="Regarding your profile">✉️ Send Email</a></div>
+      <div>
+        <a href="index.html#profile">Profile</a>
+        <a href="cv.html">CV</a>
+      </div>
+      <a class="badge" href="#" onclick="openSheet();return false;" style="display:none" id="mobileActions" onclick="openSheet();return false;">Actions</a>
+      <button class="toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">🌓 Theme</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section">
+      <div class="card fade">
+        <h1 class="accent-title">CV & Documents</h1>
+        <div class="card" style="margin:12px 0;"><a class="button" href="Morten Jensen (CV).pdf" download>Download CV (PDF)</a> <a class="button secondary" href="Morten Jensen (CV).pdf" target="_blank" rel="noopener">Open in browser</a></div>
+<div class="card"><div style="display:flex; align-items:center; gap:8px; margin-bottom:10px;"><span class="badge" tabindex="0">Inline viewer</span><span class="sub">Preview below — still downloadable</span></div><div style="height:72vh; border: 1px solid var(--border); border-radius: 12px; overflow: hidden;"><embed src="Morten Jensen (CV).pdf#toolbar=1&navpanes=0" type="application/pdf" style="width:100%; height:100%;"></div></div>
+        <h3 class="accent-title">Supporting documents</h3>
+        <ul class="list">
+          <li><a href="CliftonStrengths Top 5.pdf" target="_blank" rel="noopener">CliftonStrengths Top 5</a></li>
+          <li><a href="Key Account Management.pdf" target="_blank" rel="noopener">Key Account Management – Certificate</a></li>
+          <li><a href="eCornell Confirmation of Completion.pdf" target="_blank" rel="noopener">eCornell – Confirmation of Completion</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">The website does not collect or store any personal data, use cookies, or track visitors.</div></footer>
+
+  <div class="sticky-actions" id="sticky-actions">
+    <a class="button btn" href="Morten Jensen (CV).pdf" download>Download CV</a>
+    <a class="button btn secondary" href="#" data-user="jensenmortenn" data-domain="gmail.com" data-subject="Regarding your CV">Email</a>
+    <a class="button btn secondary" href="https://www.linkedin.com/in/morten-jensen-02634a90/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+<script src="assets/scripts.js"></script>
+
+  <div id="sheetOverlay" class="sheet-overlay" onclick="closeSheet()" hidden></div>
+  <div id="actionSheet" class="sheet" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-content">
+      <a class="button btn" href="Morten Jensen (CV).pdf" download>Download CV</a>
+      <a class="button btn secondary email-link" href="#" data-user="jensenmortenn" data-domain="gmail.com" data-subject="Regarding your CV">✉️ Email</a>
+      <a class="button btn secondary" href="https://www.linkedin.com/in/morten-jensen-02634a90/" target="_blank" rel="noopener">LinkedIn</a>
+      <button class="button" onclick="closeSheet()">Close</button>
+    </div>
+  </div>
+
+</body>
+</html>

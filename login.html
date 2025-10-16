@@ -1,0 +1,36 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enter access code</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="container" style="display:grid; place-items:center; min-height:70vh; padding:28px">
+    <div class="card" style="max-width:420px; width:100%">
+      <h1 class="accent-title">Enter access code to view the site</h1>
+      <p class="sub">For private sharing. Do not share the code publicly.</p>
+      <div style="display:flex; gap:10px">
+        <input id="pw" type="password" placeholder="Access code" style="flex:1; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--text)">
+        <button class="button" id="go">Submit</button>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:10px;align-items:center"><label style="display:flex;align-items:center;gap:6px"><input type="radio" name="remember" value="session" checked> Remember only this tab</label><label style="display:flex;align-items:center;gap:6px"><input type="radio" name="remember" value="10m"> 10 minutes</label></div><div id="err" style="color:#ef4444; font-size:14px; margin-top:8px; height:18px"></div>
+    </div>
+  </main>
+  <script>
+  (function(){
+    function submit(){
+      var v=document.getElementById('pw').value||'';
+      if(v!=='accessprofile'){ document.getElementById('err').textContent='Incorrect code. Please try again.'; return; }
+      try{ localStorage.setItem('access_ok','1'); }catch(e){}
+      var next=new URLSearchParams(location.search).get('next')||'index.html';
+      location.replace(next);
+    }
+    document.getElementById('go').addEventListener('click', submit);
+    document.getElementById('pw').addEventListener('keydown', function(e){ if(e.key==='Enter') submit(); });
+  })();
+  </script>
+</body>
+</html>
